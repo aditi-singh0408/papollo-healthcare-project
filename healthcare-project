@@ -1,0 +1,42 @@
+# 🏥 Apollo Healthcare Analytics Dashboard | Power BI
+
+## 📌 Project Overview
+
+This project is a healthcare data visualization project developed using Microsoft Power BI. It focuses on exploring healthcare-related data and presenting meaningful information through an interactive dashboard.
+
+The objective is to convert raw healthcare data into understandable visual reports that help users explore healthcare trends and performance.
+
+## 🎯 Project Objectives
+
+- Explore and understand healthcare datasets.
+- Transform raw data into meaningful visual reports.
+- Present important healthcare metrics using charts and visualizations.
+- Build an interactive dashboard using Power BI.
+- Improve data interpretation and visualization skills.
+
+## 🛠️ Tools & Technologies
+
+- **Microsoft Power BI** – Dashboard creation and data visualization.
+- **Power Query** – Data cleaning and transformation (include only if you used it).
+- **Microsoft Excel** – Data source (include only if applicable).
+
+## 📊 Dashboard Features
+
+- Interactive visualizations.
+- KPI cards (if included).
+- Charts and graphs for healthcare data analysis.
+- Filters and slicers for exploring data (if included).
+
+## 💡 Skills Demonstrated
+
+- Data Exploration
+- Data Visualization
+- Dashboard Development
+- Analytical Thinking
+- Power BI Fundamentals
+
+## 📸 Dashboard Preview
+
+Add screenshots of the dashboard here.
+
+
